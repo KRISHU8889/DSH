@@ -67,6 +67,9 @@ https://livestream.sunnxt.com/52b94f70c6e64692b2497f5023b629cd/GeminiMusicB_IN_i
 #EXTINF:-1 tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789898731_sirte%20cable%20png.png" group-title="LOCAL", SITI CABLE WGL
 https://vvsolutions-server14.in/siticablefolk_32/tracks-v1a1/mono.m3u8
 #https://vvsolutions-server14.in/siticablefolk_32/video.m3u8
+#EXTINF:-1 tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789898731_sirte%20cable%20png.png" group-title="LOCAL", HSITICABLE (సిటీ కేబుల్)
+https://vvsolutions-server14.in/siticable/tracks-v1a1/mono.m3u8
+#https://vvsolutions-server14.in/siticable/video.m3u8
 #EXTINF:-1 tvg-name="" tvg-logo="https://bhoom.b-cdn.net/wp-content/uploads/2026/05/ChatGPT-Image-May-13-2026-10_02_22-PM-1-185x278.png" group-title="Local Channels",Devi Cable Channel
 https://mumbai-edge.smartplaytv.in/DeviCable/index.m3u8
 #EXTINF:-1 group-title="Telugu Local Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d6/GTPL_LOGO_HIGH_RESOLUTION.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original", Gtpl karimnagar 
