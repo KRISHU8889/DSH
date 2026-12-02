@@ -63,7 +63,7 @@ http://livebox.pro/live/362829000761/99559955/57772.m3u8
 #EXTINF:-1 tvg-id="1129" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Maa_Music.png" CATCH-UP-FAILED="null" group-title="Telugu",Maa Music
 #EXTVLCOPT:http-user-agent=Denver1769
 https://game.playindia.fun/Jtv/6HBwPa/Jtv.mpd?id=1129
-http://livebox.pro/live/Ola1234/Ola1234/57772.m3u8 
+#http://livebox.pro/live/Ola1234/Ola1234/57772.m3u8 
 http://fastshare1.com:8080/live/Jen12345/Jen54321/57772.ts 
 #EXTINF:-1 tvg-id="23796" tvg-name="Telugu: GEMINI MUSIC (4K)" tvg-logo="https://i.ibb.co/p4knk5y/images-4.png" group-title="Star ⭐ TELUGU", Telugu: GEMINI MUSIC (4K)
 http://livebox.pro/live/362829000761/99559955/23796.m3u8
@@ -78,8 +78,6 @@ https://game.playindia.fun/Jtv/6HBwPa/Jtv.m3u8?id=3559
 #EXTINF:-1 tvg-id="565" tvg-language="Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_Abhiruchi.png" catchup-type="append" catchup-days="8" catchup-source="&begin={utc}&end={utcend}" group-title="Telugu",ETV Abhiruchi
 #EXTVLCOPT:http-user-agent=Denver1769
 https://game.playindia.fun/Jtv/6HBwPa/Jtv.mpd?id=565 
-#EXTINF:-1 tvg-id="1363" tvg-name="
-
 #EXTINF:-1 tvg-id="1112" tvg-name="Maa HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_HD.png" group-title="JioTv+ TELUGU",Maa HD
 http://livebox.pro/live/362829000761/99559955/168.m3u8
 #http://livebox.pro/live/362829000761/99559955/98886.m3u8
