@@ -3,7 +3,6 @@
 #EXTVLCOPT:http-referrer=https://bhoomtv.me/
 #EXTVLCOPT:http-user-agent=https://bhoomtv.me/
 https://bhoomtv.keralive.workers.dev/v1/manifest/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/maatvhd_live_https/82da646a8be2b3d20adc15163a6dfe4e/3.m3u8?hdntl=exp%3D1796392592%7Eacl%3D%2F*%7Edata%3Dhdntl%7Ehmac%3Dad9b4e5ebaf3fa8dca1f61197df6f44c8f55b892c6e7cc229a528fcee3d9dc88&hdnts=st%3D1735898689%7Eexp%3D1835898688%7Eacl%3D*%7Ehmac%3Df5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b&wtoken=bhoomtv_secure_token_2024
-https://bhoomtv.keralive.workers.dev/v1/manifest/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starmaa1_live_https/fa2c1995a452ddaf0acba2470ce3e324/3.m3u8
 #EXTINF:-1 tvg-logo="https://seeklogo.com/vector-logo/233457/eurosport-hd" group-title="SPORTS", EUROSPORT HD
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd?|drmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 #EXTINF:-1 tvg-id="StarMaa.in@HD" tvg-logo="https://i.imgur.com/5c9PVS0.png" group-title="Entertainment",Star Maa HD (720p)
