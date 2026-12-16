@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="289" tvg-language="Hindi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_SD.png" catchup-type="append" catchup-days="8" catchup-source="&begin={utc}&end={utcend}" group-title="Movies",Sony Max
+#EXTHTTP:{"Cookie":"","Origin":"https://www.sonyliv.com","Referer":"https://www.sonyliv.com","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36","Telegram":"@links_macha_official","Creator":"@DJ-TM"}
+https://sl.vodep39240327.workers.dev/channel/SONY MAX.m3u8
 #EXTINF:-1 tvg-logo="https://c.evidon.com/pub_logos/2796-2021122219404475.png" group-title="LOCAL", SONY KAL
 https://wurlsonypicturestv.global.transmit.live/us-east-1-a/manifest/68deeb1c0238cda82df543dd/2e5ff41b-eef8-4496-85ca-bf3a203b990a/v1/spt_sonykal_1/lg_us/latest/main/hls/video-avc1.640029-mp4a.40.2-5.m3u8?h=1080&sessionStart=1797442259963&tlSession=w_DWppu6NHNMGQNUOjxCNHIV8loSzmEgS9z9V3uztANNGDYV8B9Vo-Js-B9mkDl6YKK2t6FSzb4DR5OEMPTKGiUFfEhbKg7XagD81waaP-D1bMSqsHCdZjheWTc0RqiwwfRXU_z_v3-RrSMGmZqXhs-zhWUjnebTdCaEnOYik29kSG47gx07JGND1K5lfQ1MgPUJNxw2psOnsv0ppyxrx-PDKpCne2YcRmadMj96U3o55bmOobF_djf_EB1f4_kMqklfZFrfeIgBQco0rFO31-ACmh_bPAg_Yi809TkfiRoOSc1lsCM9A4jnYq5wf6_eadHlG2W7vpXsS_l8T0Fwm4QTA7YPzjVgWhC8ogphkn99RlQz1C-Lt-wPeXfNstkJ_BETTG82Y41WyiW3E3A9&tlSessionVer=2&uid=__USER_ID__&w=1920
 #EXTINF:-1 tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Mango/MANGOTV LOGO.jpg" group-title="LOCAL", MANGO MOBILE TV
