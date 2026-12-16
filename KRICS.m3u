@@ -1,4 +1,9 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://bhoomtv.me/wp-content/uploads/2025/11/ChatGPT-Image-Nov-7-2025-07_08_55-PM-1-200x300.png" group-title="LOCAL", HINDI HITS
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=https://bhoomtv.me/
+https://bhoomtv.me/tv/restream-tv/stream.m3u8?live=f7864e36f1790dc4069812f5a2847117cdce26bd08ce6c59f6c127dc7885aabc919ddbfb9a2a659bab7425fbdcb432aa7ea6a9c83e1d7219d762f00143fb85f0
+#https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Add_101460" tvg-language="Hindi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7b/Goldmines_logo.png" group-title="Extra Addon",Goldmines 2
 https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/tracks-v1a1/mono.m3u8 
 #https://cdn-2.pishow.tv/live/1460/master.m3u8?|User-Agent=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F129.0.0.0%20Safari%2F537.36&domain=https://www.google.com&Referer=https://www.google.com/
