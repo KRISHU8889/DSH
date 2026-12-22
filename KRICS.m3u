@@ -1,4 +1,7 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="A1TV Telugu" tvg-logo="https://bhoomtv.me/wp-content/uploads/2026/02/ChatGPT-Image-Feb-18-2026-11_48_36-AM-1-185x278.png" group-title="Telugu Tv",A1TV Telugu
+https://vvsolutions-server14.in/a1tvmedia_26/tracks-v1a1/mono.m3u8 
+#https://vvsolutions-server14.in/a1tvmedia_26/video.m3u8 
 #EXTINF:-1 tvg-id="668e0dc2368f69.47300947" tvg-logo="https://i.postimg.cc/qMw76Mfn/Screenshot-2025-04-13-212410-removebg-preview.png" group-title="Telugu Local Channel",VV Comedy HD
 http://allchannels.in:80/live/vvcomedy_100/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/bQ0TJArCvgF5uEMlfQpcwqi7Avwd0kCo91I5UwhOP6uot-CSF5yRIwKW419BinQe6WYzxLgWwaYEJdAhYKHAGw=w240-h480" group-title="LOCAL", E6TV NEWS
