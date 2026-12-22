@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="668e0dc2368f69.47300947" tvg-logo="https://i.postimg.cc/qMw76Mfn/Screenshot-2025-04-13-212410-removebg-preview.png" group-title="Telugu Local Channel",VV Comedy HD
+http://allchannels.in:80/live/vvcomedy_100/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/bQ0TJArCvgF5uEMlfQpcwqi7Avwd0kCo91I5UwhOP6uot-CSF5yRIwKW419BinQe6WYzxLgWwaYEJdAhYKHAGw=w240-h480" group-title="LOCAL", E6TV NEWS
 https://amigofx.com:1936/e6tv/e6tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0/width/1600/height/900" group-title="SPORTS", UNITE SPORTS 1HD
