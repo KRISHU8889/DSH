@@ -1,4 +1,6 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/bQ0TJArCvgF5uEMlfQpcwqi7Avwd0kCo91I5UwhOP6uot-CSF5yRIwKW419BinQe6WYzxLgWwaYEJdAhYKHAGw=w240-h480" group-title="LOCAL", E6TV NEWS
+https://amigofx.com:1936/e6tv/e6tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0/width/1600/height/900" group-title="SPORTS", UNITE SPORTS 1HD
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd|drmScheme=clearkey&drmLicense=b82c40be960748128793a88ec16b96b6:9fd2bd87744e1b2aa0d1ae2368acfa63
 #EXTINF:-1 tvg-logo="https://commons.wikimedia.org/wiki/File:STARZPLAY_png.png#/media/File:STARZPLAY_png.png" group-title="LOCAL", STARZPLAY CRICKET3
