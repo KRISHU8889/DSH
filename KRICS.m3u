@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_HD.png" group-title="LOCAL", ETV HDUS
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=https://bhoomtv.me/
+https://yupp-music.keralive.workers.dev/v1/manifest/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/etvhd_us_https/dce9afe0278484f64e061fe7a1ae260d/3.m3u8
 #EXTINF:-1 tvg-name="A1TV Telugu" tvg-logo="https://bhoomtv.me/wp-content/uploads/2026/02/ChatGPT-Image-Feb-18-2026-11_48_36-AM-1-185x278.png" group-title="Telugu Tv",A1TV Telugu
 https://vvsolutions-server14.in/a1tvmedia_26/tracks-v1a1/mono.m3u8 
 #https://vvsolutions-server14.in/a1tvmedia_26/video.m3u8 
