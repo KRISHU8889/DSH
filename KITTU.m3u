@@ -27,4 +27,29 @@ https://etwinpull-mp.akamaized.net/out/v1/85f7038f343e4984b66e74af3abd1f7b/ak895
 #EXTINF:-1 tvg-id="1354" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTeluguHD.png" CATCH-UP-FAILED="null" group-title="Telugu",Zee Telugu HD
 https://da86m1sqpm3o0.cloudfront.net/230822/zeetelugu.smil/chunklist_b5128000.m3u8 
 #https://da86m1sqpm3o0.cloudfront.net/230822/zeetelugu.smil/chunklist_b2628000.m3u8 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2ec6fa5b77ff4223a376c2b98032fbf8:afe96f602fd6abedcd9c2c8cdf799afd
+#EXTINF:-1 group-logo="https://i.ibb.co/2dwmRgM/Sun-NXT-logo-small.png" tvg-id="194396" tvg-language="Telugu" tvg-logo="https://sund-images.sunnxt.com/194396/640x360_GeminiTV_194396_b5217fee-8105-4d55-bdb6-f282715761d1.jpg" group-title="SunNxt", Gemini TV
+https://livestream4.sunnxt.com/a1a61fa1811c4d20a5c2d5e14cdc0cd2/GeminiTVB_IN_index.mpd
+#EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ETV_HD.png" group-title="LOCAL", ETV HDUS
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=https://bhoomtv.me/
+https://yupp-music.keralive.workers.dev/v1/manifest/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/etvhd_us_https/dce9afe0278484f64e061fe7a1ae260d/3.m3u8 
+#EXTVLCOPT:http-referrer=https://bhoomtv.me/
+#EXTVLCOPT:http-user-agent=https://bhoomtv.me/
+#https://etv.keralive.workers.dev/100823/etvhd_2500/chunklist.m3u8 
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=93e686ceac134f30b0a7bc3ce5a76b26:2c37e97fa0646751e1f2b85bc4b9ff8a
+#EXTINF:-1 group-logo="https://i.ibb.co/2dwmRgM/Sun-NXT-logo-small.png" tvg-id="194394" tvg-language="Telugu" tvg-logo="https://sund-images.sunnxt.com/194394/640x360_GeminiComedy_194394_f3c8c427-351c-4b4f-a67f-616ec0feb1d2.jpg" group-title="SunNxt", Gemini Comedy
+https://livestream.sunnxt.com/167c40e9521b470b87b4cf921fd0e146/GeminiComedyB_IN_index.mpd
+#EXTINF:-1 tvg-id="3561" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_Comedy.png" CATCH-UP-FAILED="null" group-title="Telugu",ETV Comedy
+https://cc-wie8j8y69d2uy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/1243c8b8-6983-4e01-b001-fd7e06ce6533/3.m3u8 
+#https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8 
+#https://cc-wie8j8y69d2uy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/9cfae9ec-2484-42bb-9163-e65105e3ae4d/2.m3u8
+#https://cc-wie8j8y69d2uy.akamaized.net/WWBI/Amagi/ETV_Comedy_IN/1080p-cc/index.m3u8 
+#https://cc-wie8j8y69d2uy.akamaized.net/WWBI/Amagi/ETV_Comedy_IN/720p-cc/index.m3u8
+#EXTINF:-1 tvg-id="668e0dc2368f69.47300947" tvg-logo="https://i.postimg.cc/qMw76Mfn/Screenshot-2025-04-13-212410-removebg-preview.png" group-title="Telugu Local Channel",VV Comedy HD
+http://allchannels.in:80/live/vvcomedy_100/tracks-v1a1/mono.m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9b93b0f6ce45438f9a66bd75165444c2:5dc0933d2793fe5739f83bfe8f23282a
 
