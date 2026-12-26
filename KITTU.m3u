@@ -116,4 +116,21 @@ https://lg.ottlive.co.in/e24/tracks-v1a1/mono.m3u8
 #EXTVLCOPT:http-referrer=https://bhoomtv.me/
 #EXTVLCOPT:http-user-agent=https://bhoomtv.me/
 https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index_1.m3u8 
+#EXTINF:-1 tvg-id="592" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Zoom.png" catchup-type="append" catchup-days="8" catchup-source="&begin={utc}&end={utcend}" group-title="Music",ZOOM
+https://dai.google.com/linear/hls/pb/event/JCAm25qkRXiKcK1AJMlvKQ/stream/0af2f385-e616-4e4a-87dc-86557c2f903c:TPE/variant/b747bf7f16eca8387cf3b154486dd818/bandwidth/1628000.m3u8 
+#https://d2esfk1pb9cdob.cloudfront.net/chunklist_0.m3u8 
+#EXTINF:-1 tvg-id="250" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Music_India.png" CATCH-UP-FAILED="null" group-title="Music",Music India
+https://amg00416-amg00416c5-samsung-in-3259.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg00416-travelxp-musicindia-samsungin/y0A-Gnt7b4qanD9s0fBC89EOY4gFOtw1b6penVeGYgbP5a2fvFTqdlyPB6I4VCgZVne6R4o-Xp6KaqlVP2xxdpucsGLJ6FJJ7o1of3jII1pO-w0SziZVMpHCMjyoEfk5CRrjDC5xN462BrRmIZ3CVdYqNoqo1X85Y1JenVpD7KJO3qCzBBmNfMLgShnXdlrigUXX1xqplIdamEKGIPFAgMT5g9UNg4fHYrRetjBZFXovytJ8x58MstnOPQu2G0cuiIrL2fHXYH7jbk1Y8f650A-dMv357gX9VcFkuVyNMfAL4Gn1oyak3CZJV8HFxZB7GO0xV42I2wYT9wraseDcPFeW-h95U8hXEUNBL73y0R2IzxTZ423V9CExMc6EXcDdk43rooJDmGWbk6_YCxAfN1ZLxnyyimHeHth6g8cHbgkeE-PJA4TO8nYET2PKwFLdGB75_I6A1AFyikMTSOdt3BRUOZR6PDK9fKvNcjXbZieKNzT3XXWzQ_q5PvzojrZRdeaItS-VCM67DsD5C60fXghWyY1GOWxafMLpaXdXT5EUtIKasDVlLeP1xPLFEwgPNhlXBuiztSZ77wuF9q-nyVTviTRh1qfGVS0fTQ9nsg/126/1920x1080_4500000/index.m3u8 
+#https://streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8 
+#https://cdn.pishow.tv/ott/live/226/226_1.m3u8 
+#https://amg00416-amg00416c5-samsung-in-3259.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg00416-travelxp-musicindia-samsungin/y0A-Gnt7b4qanD9s0fBC89EOY4gFOtw1b6penVeGYgbP5a2fvFTqdlyPB6I4VCgZVne6R4o-Xp6KaqlVP2xxdpucsGLJ6FJJ7o1of3jII1pO-w0SziZVMpHCMjyoEfk5CRrjDC5xN462BrRmIZ3CVdYqNoqo1X85Y1JenVpD7KJO3qCzBBmNfMLgShnXdlrigUXX1xqplIdamhWOd_UVgMT5g9UNg4fHYrRfumNZFXovydd7lcoM5Y2eOwu2G0cuiIrL2fHXYH7jbk1Y8f650A-dMv357gX9VcFkuVyNMfAL4Gn1oyak3CZJV8HFxZB7GO0xV42I2wYT9wraseDcPFeW-h95U8hXEUNBL73y0R2IzxTZ423V9CExMc6EXcDdk43rooJDmGWbk6_YCxAfN1ZLxnyyimHeHth6g8cHbgkeE-PJA4TO8nYET2PKwFLdGB75_I6A1AFyikMTSOdt3BRUOZR6PDK9fKvNcjXbZieKNzT3XXWzQ_q5PvzojrZRdeaItS-VCM67DsD5C60fXghWyY1GOWxafMLpaXdXT5EUtIKasDVlLeP1xPLFEwgPNhlXBuizvyF77wqF9q-naKAO5renQVaz9y4tREUTnQ/181/1280x720_2500000/index.m3u8 
+#EXTINF:-1 tvg-id="587" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/9xm.png" CATCH-UP-FAILED="null" group-title="Music",9XM
+https://wiselp.wiseplayout.com/9XM/HD1080/HD1080.m3u8 
+#https://wiselp.wiseplayout.com/9XM/HD720/HD720.m3u8 
+#https://9x.cdn.runn.tv/9XM/HD1080/HD1080.m3u8 
+#https://cc-706183qeo55ez.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/62827ad5-fb9c-4e39-9ec6-07700ce899ff/0.m3u8 
+#https://samitaorigin.tangotv.in/9XM/SAMITAORIGIN/tracks-v1a1/mono.m3u8 
+#https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xmusic4.smil/chunklist_b1928000.m3u8 
+#https://yupp-tv.keralive.workers.dev/28072023/smil:9xmusic4.smil/chunklist_b1928000.m3u8 
+#https://9xmusic2.keralive.workers.dev/28072023/smil:9xmusic4.smil/hdntl=exp=1797537717~acl=%2f*~data=hdntl~hmac=166ccf5c65cac875ca3377de247b57c5c897b9d0edfa3f8725e1b3d5bce18449/chunklist_b1928000.m3u8 
 
