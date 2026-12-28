@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Telugu Local Channel",Super TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://avatarsapi.com/google-play/com.ucnapps.supertv" group-title="Telugu Local Channel",Super TV
 http://venus.streambridge.link:8045/telugu/supertv/index.m3u8
 #EXTINF:-1 tvg-id="1112" tvg-language="Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Star_Maa_HD.png" CATCH-UP-FAILED="null" group-title="Telugu",Star Maa HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8 
